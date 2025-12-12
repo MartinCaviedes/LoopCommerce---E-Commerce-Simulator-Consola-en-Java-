@@ -7,6 +7,8 @@ out/
 *.log
 bin/
 .idea/
+*.iml
+src/
 
 
 ### Eclipse ###
